@@ -36,4 +36,4 @@ class TestIngredients:
         new_counter = home_page.get_ingredient_counter()
 
         # Проверка, что счетчик увеличился
-        assert new_counter != initial_counter, "Счетчик ингредиента не изменился"
+        assert new_counter > initial_counter, "Счетчик ингредиента не увеличился"
